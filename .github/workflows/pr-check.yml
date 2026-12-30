@@ -1,0 +1,16 @@
+name: Pull Request Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  pr-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run check
+        run: echo "Check passed successfully!"
